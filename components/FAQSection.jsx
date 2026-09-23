@@ -39,7 +39,7 @@ const faqs = [
 
 export default function FAQSection() {
   return (
-    <section className="py-10 md:py-16 bg-black">
+    <section id="faq-section" className="py-10 md:py-16 bg-black">
       <div className="container mx-auto px-4">
         <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white text-center mb-8 md:mb-12 max-w-[98%] mx-auto">
           Frequently Asked Questions

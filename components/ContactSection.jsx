@@ -33,7 +33,7 @@ export default function ContactSection() {
       icon: <Instagram className="text-primary" size={22} suppressHydrationWarning />,
       title: "Instagram",
       value: "mr_yom_gupta",
-      href: "https://Instagram.com/mr_yom_gupta"
+      href: "https://instagram.com/mr_yom_gupta"
     }
   ];
 
@@ -93,7 +93,7 @@ export default function ContactSection() {
         {/* Collaboration Section */}
         <div className="text-center mt-16 md:mt-32 mb-8 md:mb-16">
           <h2 className="text-2xl sm:text-3xl md:text-5xl mb-6 md:mb-10 text-white font-bold max-w-4xl mx-auto leading-tight">
-            Your Vision, My Craft — <span className="text-primary">Let's Build Something Great</span>
+            Your Vision, My Craft — <span className="text-primary">Let&apos;s Build Something Great</span>
           </h2>
 
           <div className="mt-8 md:mt-12 text-center">

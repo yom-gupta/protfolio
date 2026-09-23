@@ -35,19 +35,6 @@ const websiteProjects = [
   },
   {
     id: 3,
-    title: "Shree Radhe Radhe Sweets",
-    subtitle: "Traditional Sweet Shop",
-    url: "https://shree-radhe-radhe-sweets.vercel.app/",
-    description:
-      "A vibrant and culturally rich website for a traditional Indian sweet shop, featuring product galleries, festive themes, and ordering information.",
-    tags: ["Web Design", "E-Commerce", "Branding"],
-    accent: "#D4A843",
-    gradient: "from-amber-950/30 via-amber-900/10 to-transparent",
-    previewBg: "#1c1810",
-    icon: "🍬",
-  },
-  {
-    id: 4,
     title: "EasyRead",
     subtitle: "Web & Android App",
     url: "https://easyreadsyom.vercel.app/",
@@ -59,32 +46,6 @@ const websiteProjects = [
     previewBg: "#0f1c14",
     icon: "📱",
   },
-  {
-    id: 5,
-    title: "FocalFlow",
-    subtitle: "Productivity App (WIP)",
-    url: "https://focalflow.vercel.app/",
-    description:
-      "A productivity and time-management application focused on achieving deep work and flow states. Currently in development.",
-    tags: ["Productivity", "Web App", "WIP"],
-    accent: "#8B5CF6",
-    gradient: "from-purple-950/30 via-purple-900/10 to-transparent",
-    previewBg: "#160f24",
-    icon: "⚡",
-  },
-  {
-    id: 6,
-    title: "Tera Mera",
-    subtitle: "Early Web Project",
-    url: "https://tera-mera.vercel.app/",
-    description:
-      "One of my very first web development projects! A nostalgic look back at where my coding journey began.",
-    tags: ["Legacy", "First Project", "Web Design"],
-    accent: "#4F46E5",
-    gradient: "from-indigo-950/30 via-indigo-900/10 to-transparent",
-    previewBg: "#0f1124",
-    icon: "🚀",
-  }
 ];
 
 export default function WebsitesSection() {
@@ -261,6 +222,21 @@ export default function WebsitesSection() {
             </motion.div>
           ))}
         </div>
+
+        {/* And many more */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          className="flex items-center justify-center gap-3 sm:gap-4 mt-10 md:mt-12"
+        >
+          <div className="h-[1px] w-12 sm:w-20 bg-gradient-to-r from-transparent to-white/20" />
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-white/10 bg-white/[0.03] backdrop-blur-sm text-gray-300 text-xs sm:text-sm font-medium tracking-wide">
+            <span className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse" />
+            <span>...and many more</span>
+          </div>
+          <div className="h-[1px] w-12 sm:w-20 bg-gradient-to-l from-transparent to-white/20" />
+        </motion.div>
 
         {/* CTA */}
         <motion.div

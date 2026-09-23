@@ -12,7 +12,7 @@ export default function Footer() {
           <h4 className="text-white text-base md:text-lg mb-2 md:mb-3">Find me on</h4>
           <div className="flex justify-center space-x-4">
             <a
-              href="https://Instagram.com/mr_yom_gupta"
+              href="https://instagram.com/mr_yom_gupta"
               target="_blank"
               rel="noopener noreferrer"
               className="bg-primary/10 p-3 rounded-full hover:bg-primary/20 transition-colors inline-block"

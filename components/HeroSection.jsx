@@ -162,13 +162,13 @@ export default function HeroSection() {
         >
           <TypeAnimation
             sequence={[
-              "Thumbnail Designer",
-              2000,
               "Video Editor",
+              2000,
+              "Thumbnail Designer",
               2000,
               "Motion Graphics Artist",
               2000,
-              "Helping Content Creator to grow",
+              "Helping Content Creators Grow",
               2000,
             ]}
             wrapper="p"

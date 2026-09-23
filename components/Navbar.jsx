@@ -14,21 +14,22 @@ import {
 
 const navLinks = [
   { name: "Home", href: "#home-section", icon: Home },
-  { name: "About", href: "#about-section", icon: User },
-  { name: "Websites", href: "#websites-section", icon: Globe },
   { name: "Videos", href: "#video-section", icon: Video },
   { name: "Thumbnails", href: "#thumbnail-section", icon: ImageIcon },
+  { name: "About", href: "#about-section", icon: User },
   { name: "Designs", href: "#design-section", icon: ImageIcon },
+  { name: "Websites", href: "#websites-section", icon: Globe },
   { name: "Contact", href: "#contact-section", icon: Mail },
 ];
 
 // Mobile shows all nav items as icons only
 const mobileNavLinks = [
   { name: "Home", href: "#home-section", icon: Home },
-  { name: "About", href: "#about-section", icon: User },
-  { name: "Websites", href: "#websites-section", icon: Globe },
   { name: "Videos", href: "#video-section", icon: Video },
+  { name: "Thumbnails", href: "#thumbnail-section", icon: ImageIcon },
+  { name: "About", href: "#about-section", icon: User },
   { name: "Designs", href: "#design-section", icon: ImageIcon },
+  { name: "Websites", href: "#websites-section", icon: Globe },
   { name: "Contact", href: "#contact-section", icon: Mail },
 ];
 

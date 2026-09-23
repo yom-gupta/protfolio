@@ -7,11 +7,11 @@ import { Sparkles, Music, Gamepad2, Camera, Palette, Mountain, Dumbbell, BookOpe
 const interests = [
   { name: "Painting", emoji: "🎨", icon: <Palette className="w-4 h-4" />, color: "bg-[#4ade80]/20 text-[#4ade80] border-[#4ade80]/30" },
   { name: "Photography", emoji: "📷", icon: <Camera className="w-4 h-4" />, color: "bg-[#38bdf8]/20 text-[#38bdf8] border-[#38bdf8]/30" },
-  { name: "filmmaking", emoji: "🎥", icon: <Camera className="w-4 h-4" />, color: "bg-[#fb923c]/20 text-[#fb923c] border-[#fb923c]/30" },
+  { name: "Filmmaking", emoji: "🎥", icon: <Camera className="w-4 h-4" />, color: "bg-[#fb923c]/20 text-[#fb923c] border-[#fb923c]/30" },
   { name: "Gaming", emoji: "🎮", icon: <Gamepad2 className="w-4 h-4" />, color: "bg-[#fb7185]/20 text-[#fb7185] border-[#fb7185]/30" },
   { name: "Running", emoji: "🥾", icon: <Mountain className="w-4 h-4" />, color: "bg-[#facc15]/20 text-[#facc15] border-[#facc15]/30" },
   { name: "Music", emoji: "🎵", icon: <Music className="w-4 h-4" />, color: "bg-[#818cf8]/20 text-[#818cf8] border-[#818cf8]/30" },
-  { name: "GYM rat", emoji: "🏋️", icon: <Dumbbell className="w-4 h-4" />, color: "bg-[#2dd4bf]/20 text-[#2dd4bf] border-[#2dd4bf]/30" },
+  { name: "Fitness & Gym", emoji: "🏋️", icon: <Dumbbell className="w-4 h-4" />, color: "bg-[#2dd4bf]/20 text-[#2dd4bf] border-[#2dd4bf]/30" },
   { name: "Reading", emoji: "📚", icon: <BookOpen className="w-4 h-4" />, color: "bg-[#fb923c]/20 text-[#fb923c] border-[#fb923c]/30" },
   { name: "Coding", emoji: "💻", icon: <Laptop className="w-4 h-4" />, color: "bg-[#fb923c]/20 text-[#fb923c] border-[#fb923c]/30" },
 ];
@@ -86,7 +86,7 @@ export default function BeyondCode() {
                   <div className="absolute inset-0 bg-primary/20 rounded-full blur-3xl animate-pulse" />
                   <div className="relative w-28 h-28 sm:w-36 sm:h-36 md:w-40 md:h-40 rounded-full border-4 border-primary/30 p-2 overflow-hidden bg-black/50 backdrop-blur-md">
                     <Image
-                      src="/img/pfpf v2.jpg"
+                      src="/img/pfp v2.png"
                       alt="Avatar"
                       fill
                       className="object-cover rounded-full"
@@ -113,7 +113,7 @@ export default function BeyondCode() {
                     Premiere
                   </div>
                   <div className="px-3 sm:px-4 py-1 sm:py-1.5 rounded-full bg-white/5 border border-white/10 text-[9px] sm:text-[10px] text-gray-400 font-bold uppercase tracking-widest leading-none">
-                    GYM rat
+                    Fitness
                   </div>
                 </div>
               </div>

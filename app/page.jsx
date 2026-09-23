@@ -13,14 +13,14 @@ const CustomCursor = dynamic(() => import("@/components/CustomCursor"), {
 });
 
 // Below-the-fold components loaded lazily for performance
+const TestimonialsSection = dynamic(() => import("@/components/TestimonialsSection"));
+const VideoSection = dynamic(() => import("@/components/VideoSection"));
+const ThumbnailSection = dynamic(() => import("@/components/ThumbnailSection"));
 const AboutSection = dynamic(() => import("@/components/AboutSection"));
 const BeyondCode = dynamic(() => import("@/components/BeyondCode"));
-const WebsitesSection = dynamic(() => import("@/components/WebsitesSection"));
-const VideoSection = dynamic(() => import("@/components/VideoSection"));
 const DesignShowcase = dynamic(() => import("@/components/DesignShowcase"));
+const WebsitesSection = dynamic(() => import("@/components/WebsitesSection"));
 // const BrandIdentitySection = dynamic(() => import("@/components/BrandIdentitySection"));
-const ThumbnailSection = dynamic(() => import("@/components/ThumbnailSection"));
-const TestimonialsSection = dynamic(() => import("@/components/TestimonialsSection"));
 const FAQSection = dynamic(() => import("@/components/FAQSection"));
 const ContactSection = dynamic(() => import("@/components/ContactSection"));
 const Footer = dynamic(() => import("@/components/Footer"));
@@ -57,11 +57,27 @@ export default function Home() {
       <Navbar />
 
       <div className="w-full relative">
-        {/* Section 1: Hero (Sticky Animation) */}
+        {/* Section 1: Hero (Hook + Identity) */}
         <div className="relative z-20">
           <HeroSection />
         </div>
 
+        {/* Section 2: Testimonials / Social Proof (Trust first) */}
+        <AnimatedSection>
+          <TestimonialsSection />
+        </AnimatedSection>
+
+        {/* Section 3: Core Portfolio — Videos */}
+        <AnimatedSection>
+          <VideoSection />
+        </AnimatedSection>
+
+        {/* Section 4: Core Portfolio — Thumbnails */}
+        <AnimatedSection>
+          <ThumbnailSection />
+        </AnimatedSection>
+
+        {/* Section 5: About & Personality (Bio after proof & work) */}
         <AnimatedSection>
           <AboutSection />
         </AnimatedSection>
@@ -70,34 +86,22 @@ export default function Home() {
           <BeyondCode />
         </AnimatedSection>
 
-        <AnimatedSection>
-          <TestimonialsSection />
-        </AnimatedSection>
-
-        <AnimatedSection>
-          <WebsitesSection />
-        </AnimatedSection>
-
-        <AnimatedSection>
-          <VideoSection />
-        </AnimatedSection>
-
-        <AnimatedSection>
-          <ThumbnailSection />
-        </AnimatedSection>
-
+        {/* Section 6: Supporting Portfolio — Designs */}
         <AnimatedSection>
           <DesignShowcase />
         </AnimatedSection>
 
-        {/* <AnimatedSection>
-          <BrandIdentitySection />
-        </AnimatedSection> */}
+        {/* Section 7: Growing Service — Websites */}
+        <AnimatedSection>
+          <WebsitesSection />
+        </AnimatedSection>
 
+        {/* Section 8: FAQ (Objection handling) */}
         <AnimatedSection>
           <FAQSection />
         </AnimatedSection>
 
+        {/* Section 9: Contact (The Close) */}
         <AnimatedSection>
           <ContactSection />
         </AnimatedSection>

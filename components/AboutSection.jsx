@@ -3,6 +3,8 @@
 import { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { motion } from "framer-motion";
+import { User } from "lucide-react";
 import { trackEvent } from "@/utils/analytics";
 
 const skills = [
@@ -44,8 +46,40 @@ export default function AboutSection() {
   }, []);
 
   return (
-    <section id="about-section" className="pt-16 md:pt-20 pb-0 bg-black">
+    <section id="about-section" className="pt-6 md:pt-10 pb-0 bg-black">
       <div className="container-custom">
+        {/* Big Section Header */}
+        <div className="text-center mb-8 md:mb-12 relative">
+          <h1 className="projects-bg select-none pointer-events-none">ABOUT</h1>
+          <motion.div
+            initial={{ opacity: 0, y: 15 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-primary/30 bg-primary/10 text-primary text-xs font-bold uppercase tracking-widest mb-4 relative z-10"
+          >
+            <User size={12} />
+            Who I Am
+          </motion.div>
+          <motion.h2
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.1 }}
+            className="text-4xl sm:text-5xl md:text-6xl font-bold text-white relative z-10 font-serif"
+          >
+            About <span className="text-primary">Me</span>
+          </motion.h2>
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.2 }}
+            className="text-gray-400 max-w-2xl mx-auto text-sm sm:text-base mt-4 relative z-10"
+          >
+            The person, the process, and the creative obsession behind high-performing content.
+          </motion.p>
+        </div>
+
         <div className="flex flex-col lg:flex-row gap-8 lg:gap-10 lg:items-center">
 
           <div className="w-full lg:w-5/12 flex mt-6 lg:mt-0">
@@ -56,7 +90,7 @@ export default function AboutSection() {
                   <div className="w-full sm:w-5/12 mx-auto sm:mx-0 flex justify-center">
                     <div className="about-img relative w-32 h-32 sm:w-full sm:h-auto overflow-hidden rounded-lg shadow-lg">
                       <Image
-                        src="/img/pfpf v2.jpg"
+                        src="/img/pfp v1.jpg"
                         alt="Rishabh Gupta"
                         width={200}
                         height={200}
@@ -102,17 +136,18 @@ export default function AboutSection() {
 
           <div className="w-full lg:w-7/12 about-container pl-0 lg:pl-10">
             <div className="relative pb-3 mb-6 md:mb-8">
-              <h1 className="projects-bg opacity-10 top-0 left-0 lg:left-[-10%] whitespace-nowrap hidden sm:block">ABOUT</h1>
-              <h2 className="mb-4 md:mb-6 text-white text-2xl sm:text-3xl md:text-4xl font-bold relative z-10 text-center lg:text-left">About Me</h2>
+              <h3 className="mb-4 md:mb-6 text-white text-2xl sm:text-3xl font-bold text-center lg:text-left">
+                Turning Raw Footage Into <span className="text-primary">High-Impact Stories</span>
+              </h3>
               <p className="text-gray-300 text-base sm:text-lg text-center sm:text-left">
-                I'm Rishabh a video editor, thumbnail designer, and creative based in Delhi, India.
-                I've spent 2+ years working behind the scenes for YouTube and Instagram creators,
+                I&apos;m Rishabh, a video editor, thumbnail designer, and creative based in Delhi, India.
+                I&apos;ve spent 2+ years working behind the scenes for YouTube and Instagram creators,
                 helping them turn raw footage into content that actually performs.
               </p>
               <p className="text-gray-400 text-sm sm:text-base text-center sm:text-left mt-3">
-                I don't just edit videos — I think about why a viewer clicks, why they stay, and why
-                they come back. That's what drives every cut, every color grade, and every thumbnail I make.
-                I've collaborated with creators ranging from 30K to 20M+ subscribers across niches like
+                I don&apos;t just edit videos — I think about why a viewer clicks, why they stay, and why
+                they come back. That&apos;s what drives every cut, every color grade, and every thumbnail I make.
+                I&apos;ve collaborated with creators ranging from 30K to 20M+ subscribers across niches like
                 fitness, health, tech, education, and lifestyle.
               </p>
 

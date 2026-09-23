@@ -52,7 +52,10 @@ export default function RootLayout({ children }) {
       className={`${poppins.variable} ${playfair.variable} scroll-smooth antialiased`}
       suppressHydrationWarning
     >
-      <head>
+      <body
+        className="antialiased font-sans bg-black text-white min-h-screen overflow-x-hidden"
+        suppressHydrationWarning
+      >
         {/* Google Analytics */}
         <Script
           async
@@ -67,11 +70,7 @@ export default function RootLayout({ children }) {
             gtag('config', 'G-MLEE9CG5YH');
           `}
         </Script>
-      </head>
-      <body
-        className="antialiased font-sans bg-black text-white min-h-screen overflow-x-hidden"
-        suppressHydrationWarning
-      >
+
         <ScrollTracker />
         {children}
       </body>

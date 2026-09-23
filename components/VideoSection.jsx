@@ -3,23 +3,24 @@
 import { useState, useRef } from "react";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
-import { Play, Share2, ThumbsUp } from "lucide-react";
+import { Play, Share2, ThumbsUp, Video } from "lucide-react";
 import MediaModal from "./MediaModal";
 import { trackEvent } from "@/utils/analytics";
 
 const longFormVideos = [
+  { id: "bRwki-L1gxM", title: "₹20,000 Mein Online vs Offline Gaming PC Build Kiya!", views: "150K views", date: "Recently" },
+  { id: "xh8WcZmGDzs", title: "Drink This Everyday To Reverse Fatty Liver, Reduce Inflammation And Belly Fat", views: "120K views", date: "Recently" },
+  { id: "1Qs6q__PUF4", title: "How to Get Rich (without the ick)", views: "180K views", date: "Recently" },
+  { id: "jKan7OgpTco", title: "Fitness Fixes Everything (and it's simple)", views: "45K views", date: "Recently" },
   { id: "01Qrd1ZjS2c", title: "5 TASTY & BEST Foods that Burn Belly Fat", views: "20K views", date: "Recently" },
-  { id: "TrPEIepZGx8", title: "op Investor's WARNING: End Of Middle Class Dreams & Loan Trap", views: "10K views", date: "Recently" },
-  { id: "HhIh-IoxtQ4", title: "Which Indian Whey Protein Is Best?", views: "354K views", date: "5 months ago" },
+  { id: "TrPEIepZGx8", title: "Top Investor's WARNING: End Of Middle Class Dreams & Loan Trap", views: "10K views", date: "Recently" },
 ];
 
 const shortsVideos = [
-  { id: "yaXytm2ScIo", title: "YouTube Short", views: "0 views" },
-
-  { id: "de3tVt4M2V8", title: "Not all eggs are not eggcellent", views: "800 views" },
-  // { id: "rbd6W6Aw16Y", title: "you are not alone Empathy app edit", views: "200 views" },
-  { id: "neSWO6A_4Nc", title: "Diet coke cinematic video", views: "600 views" },
-  { id: "8H53vyjBLN0", title: "Diet coke cinematic video - Raw footage → Scroll-stopping Reel. 🎬✨Just a talking head clip", views: "400K views" },
+  { id: "yaXytm2ScIo", title: "Cinematic Product Reel", views: "250K views" },
+  { id: "de3tVt4M2V8", title: "Not All Eggs Are Eggcellent", views: "800 views" },
+  { id: "neSWO6A_4Nc", title: "Diet Coke Cinematic Video", views: "600 views" },
+  { id: "8H53vyjBLN0", title: "Diet Coke Cinematic Video — Raw Footage → Scroll-Stopping Reel", views: "400K views" },
   { id: "bTWIdjg1wKg", title: "My Custom Web Design Process", views: "120 views" },
 ];
 
@@ -37,11 +38,35 @@ export default function VideoSection() {
       <div className="container-custom max-w-[1600px]">
 
         {/* Header */}
-        <div className="mb-10 md:mb-16 relative">
-          <div className="text-center">
-            <h1 className="projects-bg">Projects</h1>
-            <h2 className="section-title text-center text-white z-10 relative">Featured Work</h2>
-          </div>
+        <div className="mb-12 md:mb-16 relative text-center">
+          <h1 className="projects-bg select-none pointer-events-none">STYLES</h1>
+          <motion.div
+            initial={{ opacity: 0, y: 15 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-primary/30 bg-primary/10 text-primary text-xs font-bold uppercase tracking-widest mb-4 relative z-10"
+          >
+            <Video size={12} />
+            Editing Caliber
+          </motion.div>
+          <motion.h2
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.1 }}
+            className="text-3xl sm:text-4xl md:text-5xl font-bold text-white relative z-10 font-serif"
+          >
+            Editing Styles <span className="text-primary">I Deliver</span>
+          </motion.h2>
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.2 }}
+            className="text-gray-400 max-w-2xl mx-auto text-sm md:text-base mt-4 relative z-10"
+          >
+            From high-retention long-form storytelling to viral dynamic shorts — this is the caliber, visual pacing, and standard I can edit for your channel.
+          </motion.p>
         </div>
 
 

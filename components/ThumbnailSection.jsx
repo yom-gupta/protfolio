@@ -154,7 +154,7 @@ const thumbnailsData = [
 
 ];
 
-const categories = ["All", "Fitness", "Tech", "Education", "Design"];
+const categories = ["All", "Fitness", "Tech", "Education"];
 
 export default function ThumbnailSection() {
   const [selectedImage, setSelectedImage] = useState(null);
@@ -175,7 +175,7 @@ export default function ThumbnailSection() {
   }, []);
 
   return (
-    <section id="thumbnail-section" className="section-padding bg-black min-h-screen pt-16 md:pt-24 border-t border-white/5">
+    <section id="thumbnail-section" className="bg-black pt-16 md:pt-24 pb-6 md:pb-10 border-t border-white/5">
       <div className="container-custom">
         <div className="text-center mb-10 md:mb-16 space-y-3 md:space-y-4">
           <motion.h2
@@ -216,7 +216,7 @@ export default function ThumbnailSection() {
         </div>
 
         {/* Brand-Integrated Card Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 sm:gap-6 md:gap-8 mb-12 md:mb-20">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 sm:gap-6 md:gap-8">
           <AnimatePresence mode="popLayout">
             {visibleThumbnails.map((thumbnail) => (
               <motion.div
