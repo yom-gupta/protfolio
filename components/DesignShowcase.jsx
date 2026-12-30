@@ -10,6 +10,8 @@ import { trackEvent } from "@/utils/analytics";
 const designData = [
   {
     id: 9,
+    width: 1080,
+    height: 1350,
     title: "Vogue Creative Poster - Day 1",
     category: "Posters",
     image: "/img/desing/day 1.jpg",
@@ -17,6 +19,8 @@ const designData = [
   },
   {
     id: 10,
+    width: 1080,
+    height: 1350,
     title: "Futuristic UI Poster - Day 2",
     category: "Posters",
     image: "/img/desing/Day2.jpg",
@@ -24,6 +28,8 @@ const designData = [
   },
   {
     id: 11,
+    width: 1080,
+    height: 1350,
     title: "Cinematic Key Art - Day 6",
     category: "Posters",
     image: "/img/desing/day 6.jpg",
@@ -31,6 +37,8 @@ const designData = [
   },
   {
     id: 12,
+    width: 1080,
+    height: 1350,
     title: "Gym Motivation Social Media Post",
     category: "Graphics",
     image: "/img/desing/gym post.jpg",
@@ -38,6 +46,8 @@ const designData = [
   },
   {
     id: 13,
+    width: 1080,
+    height: 1350,
     title: "Urban Streetwear Poster Design",
     category: "Graphics",
     image: "/img/desing/postt 2.jpg",
@@ -45,6 +55,8 @@ const designData = [
   },
   {
     id: 14,
+    width: 1122,
+    height: 1402,
     title: "Why Hire A Video Designer?",
     category: "Graphics",
     image: "/img/desing/why hire me.png",
@@ -53,6 +65,8 @@ const designData = [
 
   {
     id: 16,
+    width: 1920,
+    height: 1080,
     title: "This Is Love - Chemistry Breakdown",
     category: "Thumbnails",
     image: "/img/desing/this is love.jpg",
@@ -61,6 +75,8 @@ const designData = [
 
   {
     id: 18,
+    width: 1080,
+    height: 1350,
     title: "Cinematic Fashion Portrait (AI Prompts)",
     category: "Graphics",
     image: "/img/desing/Artboard 1.jpg",
@@ -68,6 +84,8 @@ const designData = [
   },
   {
     id: 19,
+    width: 1080,
+    height: 1350,
     title: "Cinematic Fashion Portrait Layout",
     category: "Graphics",
     image: "/img/desing/Artboard 2.jpg",
@@ -149,8 +167,9 @@ export default function DesignShowcase() {
                 <Image
                   src={item.image}
                   alt={item.title}
-                  fill
-                  className="object-cover transition-transform duration-700 group-hover:scale-110"
+                  width={item.width}
+                  height={item.height}
+                  className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                 />
 

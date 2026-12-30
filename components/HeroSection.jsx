@@ -8,7 +8,6 @@ import { TypeAnimation } from "react-type-animation";
 import { trackEvent } from "@/utils/analytics";
 
 export default function HeroSection() {
-  const [isMounted, setIsMounted] = useState(false);
   const [isMuted, setIsMuted] = useState(true);
   const containerRef = useRef(null);
   const iframeRef = useRef(null);
@@ -22,8 +21,6 @@ export default function HeroSection() {
   const videoScale = useTransform(scrollY, [0, 500], [1, 1.15]);
 
   useEffect(() => {
-    setIsMounted(true);
-
     // YouTube Iframe API Setup
     if (!window.YT) {
       const tag = document.createElement("script");
@@ -86,8 +83,6 @@ export default function HeroSection() {
     }
   };
 
-  if (!isMounted) return <div className="h-screen bg-black" />;
-
   return (
     <section
       id="home-section"
@@ -102,6 +97,7 @@ export default function HeroSection() {
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full min-w-[100vw] min-h-[56.25vw] md:min-h-[100vh] md:min-w-[177.77vh]">
           <iframe
             id="hero-video-iframe"
+            title="Rishabh Gupta editing showreel"
             ref={iframeRef}
             className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[115%] h-[115%] md:w-[130%] md:h-[130%] pointer-events-none"
             src="https://www.youtube.com/embed/Ya3mYXCN7-I?autoplay=1&mute=1&loop=1&controls=0&disablekb=1&fs=0&iv_load_policy=3&modestbranding=1&rel=0&playlist=Ya3mYXCN7-I&playsinline=1&enablejsapi=1"
@@ -151,6 +147,7 @@ export default function HeroSection() {
         >
           Rishabh
           <span className="text-primary italic font-light"> Gupta</span>
+          <span className="sr-only"> — Video Editor and Thumbnail Designer in Delhi</span>
         </motion.h1>
 
         {/* Typing Animation for Roles - Smaller */}

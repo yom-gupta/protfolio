@@ -88,8 +88,9 @@ export default function BeyondCode() {
                     <Image
                       src="/img/pfp v2.png"
                       alt="Avatar"
-                      fill
-                      className="object-cover rounded-full"
+                      width={1121}
+                      height={1121}
+                      className="absolute inset-0 w-full h-full object-cover rounded-full"
                       sizes="(max-width: 640px) 112px, (max-width: 768px) 144px, 160px"
                     />
                   </div>

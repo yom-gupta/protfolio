@@ -39,7 +39,7 @@ export default function VideoSection() {
 
         {/* Header */}
         <div className="mb-12 md:mb-16 relative text-center">
-          <h1 className="projects-bg select-none pointer-events-none">STYLES</h1>
+          <div aria-hidden="true" className="projects-bg select-none pointer-events-none">STYLES</div>
           <motion.div
             initial={{ opacity: 0, y: 15 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -65,7 +65,7 @@ export default function VideoSection() {
             transition={{ delay: 0.2 }}
             className="text-gray-400 max-w-2xl mx-auto text-sm md:text-base mt-4 relative z-10"
           >
-            From high-retention long-form storytelling to viral dynamic shorts — this is the caliber, visual pacing, and standard I can edit for your channel.
+            I edit long-form YouTube videos, Shorts and Instagram Reels. Compare the pacing of a gaming PC build, a fitness explainer and a cinematic product reel below.
           </motion.p>
         </div>
 
@@ -85,8 +85,9 @@ export default function VideoSection() {
                   <Image
                     src={`https://img.youtube.com/vi/${video.id}/hqdefault.jpg`}
                     alt={video.title}
-                    fill
-                    className="object-cover transition-all duration-700 group-hover:scale-105"
+                    width={480}
+                    height={360}
+                    className="absolute inset-0 w-full h-full object-cover transition-all duration-700 group-hover:scale-105"
                     sizes="(max-width: 768px) 100vw, 33vw"
                   />
                   <div className="absolute inset-0 flex items-center justify-center z-20">
@@ -136,8 +137,9 @@ export default function VideoSection() {
                   <Image
                     src={`https://img.youtube.com/vi/${video.id}/0.jpg`}
                     alt={video.title}
-                    fill
-                    className="object-cover brightness-75 group-hover:brightness-100 transition-all duration-700"
+                    width={480}
+                    height={360}
+                    className="absolute inset-0 w-full h-full object-cover brightness-75 group-hover:brightness-100 transition-all duration-700"
                     sizes="(max-width: 640px) 160px, (max-width: 768px) 200px, 280px"
                   />
 

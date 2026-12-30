@@ -151,7 +151,7 @@ export default function TestimonialsSection() {
                             width={56}
                             height={56}
                             className="w-12 h-12 md:w-14 md:h-14 rounded-full object-cover grayscale hover:grayscale-0 transition-all duration-500 ring-1 ring-white/20"
-                            loading="lazy"
+                            loading={outerIdx === 0 && idx === 0 ? "eager" : "lazy"}
                           />
                           <div className="absolute -bottom-1 -right-1 bg-primary text-black rounded-full p-0.5">
                             <svg className="w-3 h-3" viewBox="0 0 24 24" fill="currentColor">

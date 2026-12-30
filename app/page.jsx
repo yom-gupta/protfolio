@@ -56,7 +56,7 @@ export default function Home() {
       <CustomCursor />
       <Navbar />
 
-      <div className="w-full relative">
+      <main className="w-full relative">
         {/* Section 1: Hero (Hook + Identity) */}
         <div className="relative z-20">
           <HeroSection />
@@ -105,7 +105,7 @@ export default function Home() {
         <AnimatedSection>
           <ContactSection />
         </AnimatedSection>
-      </div>
+      </main>
 
       <Footer />
       <BackToTop />

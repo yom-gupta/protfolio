@@ -50,7 +50,7 @@ export default function AboutSection() {
       <div className="container-custom">
         {/* Big Section Header */}
         <div className="text-center mb-8 md:mb-12 relative">
-          <h1 className="projects-bg select-none pointer-events-none">ABOUT</h1>
+          <div aria-hidden="true" className="projects-bg select-none pointer-events-none">ABOUT</div>
           <motion.div
             initial={{ opacity: 0, y: 15 }}
             whileInView={{ opacity: 1, y: 0 }}

@@ -193,7 +193,7 @@ export default function ThumbnailSection() {
             transition={{ delay: 0.1 }}
             className="text-gray-400 max-w-2xl mx-auto text-sm md:text-base"
           >
-            Strategic designs engineered for high CTR. Each thumbnail is a blend of psychology, visual hierarchy, and brand storytelling.
+            I design YouTube thumbnails for fitness, tech and education creators. Browse supplement rankings, laptop reviews and coding tutorials by category.
           </motion.p>
 
           {/* Styled Filter Bar */}
@@ -239,8 +239,9 @@ export default function ThumbnailSection() {
                   <Image
                     src={`/img/thumbnails/${thumbnail.image}`}
                     alt={thumbnail.title}
-                    fill
-                    className="object-cover transition-transform duration-700 group-hover:scale-110 group-hover:blur-[2px]"
+                    width={1920}
+                    height={1080}
+                    className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 group-hover:blur-[2px]"
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                   />
 

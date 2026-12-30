@@ -15,7 +15,7 @@ export default function ContactSection() {
       icon: <GlobeIcon className="text-primary" size={22} suppressHydrationWarning />,
       title: "Website",
       value: "yomgupta.com",
-      href: "https://yomgupta.com"
+      href: "https://www.yomgupta.com/"
     },
     {
       icon: <Phone className="text-primary" size={22} suppressHydrationWarning />,

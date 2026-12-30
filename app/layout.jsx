@@ -17,10 +17,42 @@ const playfair = Playfair_Display({
   display: "swap",
 });
 
+const siteUrl = "https://www.yomgupta.com/";
+const title = "Rishabh Gupta | Video Editor & Thumbnail Designer";
+const description =
+  "Delhi-based video editor and thumbnail designer for YouTube and Instagram creators. Explore Rishabh Gupta’s long-form edits, Shorts, Reels and thumbnails.";
+const portrait = new URL("/img/pfpf%20v2.jpg", siteUrl).href;
+
+const profile = {
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  url: siteUrl,
+  name: title,
+  mainEntity: {
+    "@type": "Person",
+    name: "Rishabh Gupta",
+    alternateName: "mr_yom_gupta",
+    jobTitle: "Video Editor and Thumbnail Designer",
+    url: siteUrl,
+    image: portrait,
+    sameAs: ["https://www.instagram.com/mr_yom_gupta/"],
+    workLocation: { "@type": "City", name: "Delhi, India" },
+    knowsAbout: ["YouTube video editing", "Instagram Reels", "Thumbnail design", "Motion graphics"],
+  },
+};
+
 export const metadata = {
-  title: "Rishabh Gupta (@mr_yom_gupta) - Video Editor & Thumbnail Designer",
-  description:
-    "I help YouTube & Instagram creators grow through cinematic video editing, high-converting thumbnails, and scroll-stopping visuals. Trusted by creators from 30K to 20M+ subscribers. Based in Delhi, available worldwide.",
+  title,
+  description,
+  alternates: { canonical: siteUrl },
+  openGraph: {
+    type: "profile",
+    url: siteUrl,
+    title,
+    description,
+    images: [{ url: portrait, width: 1080, height: 1080, alt: "Rishabh Gupta" }],
+  },
+  twitter: { card: "summary", title, description, images: [portrait] },
   keywords: [
     "video editor",
     "thumbnail designer",
@@ -71,6 +103,10 @@ export default function RootLayout({ children }) {
           `}
         </Script>
 
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(profile) }}
+        />
         <ScrollTracker />
         {children}
       </body>

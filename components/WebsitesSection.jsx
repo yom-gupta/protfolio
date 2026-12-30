@@ -134,8 +134,9 @@ export default function WebsitesSection() {
                     <Image
                       src={`https://api.microlink.io/?url=${encodeURIComponent(project.url)}&screenshot=true&meta=false&embed=screenshot.url&type=png&viewport.width=1280&viewport.height=800`}
                       alt={`${project.title} preview`}
-                      fill
-                      className="object-cover object-top"
+                      width={1280}
+                      height={800}
+                      className="absolute inset-0 w-full h-full object-cover object-top"
                       sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       unoptimized
                     />
@@ -178,6 +179,7 @@ export default function WebsitesSection() {
                     </p>
                   </div>
                   <a
+                    aria-label={`Visit ${project.title}`}
                     href={project.url}
                     target="_blank"
                     rel="noopener noreferrer"
